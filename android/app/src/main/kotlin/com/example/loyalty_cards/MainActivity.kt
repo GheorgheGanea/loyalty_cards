@@ -1,0 +1,5 @@
+package com.example.loyalty_cards
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
